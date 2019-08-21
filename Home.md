@@ -1,0 +1,3 @@
+Welcome to the RG92-let-us-get-some-buckets wiki!
+
+-Implementirane inicijalizacione funkcije i kada se pokrene prikazuje se prazan ekran. Od komandi podrzava samo Esc za kraj. Plan za sledeci komit je da se implementiraju lopta, obruc i da se simulira kretnja obruca, kao i komande koje se unose sa tastature.![Screenshot 1](https://github.com/MATF-RG18/RG92-let-us-get-some-buckets/blob/master/screenshots/Screenshot%20from%202019-08-21%2020-04-06.png)
